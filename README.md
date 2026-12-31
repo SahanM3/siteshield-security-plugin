@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="SiteShield logo" width="160"></p>
 
-# SiteShield Security (working title)
+# SiteShield Security for WordPress
 
 Lightweight, plain-language WordPress security for non-technical site owners.
 
